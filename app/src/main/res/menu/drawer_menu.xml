@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/menu_camera"
+            android:title="@string/menu_camera" />
+        <item
+            android:id="@+id/menu_file_manager"
+            android:title="@string/menu_file_manager" />
+        <item
+            android:id="@+id/menu_word_editor"
+            android:title="@string/menu_word_editor" />
+        <item
+            android:id="@+id/menu_excel_editor"
+            android:title="@string/menu_excel_editor" />
+        <item
+            android:id="@+id/menu_powerpoint_editor"
+            android:title="@string/menu_powerpoint_editor" />
+        <item
+            android:id="@+id/menu_pdf_editor"
+            android:title="@string/menu_pdf_editor" />
+        <item
+            android:id="@+id/menu_video_player"
+            android:title="@string/menu_video_player" />
+        <item
+            android:id="@+id/menu_image_gallery"
+            android:title="@string/menu_image_gallery" />
+        <item
+            android:id="@+id/menu_settings"
+            android:title="@string/menu_settings" />
+        <item
+            android:id="@+id/menu_developer"
+            android:title="@string/menu_developer" />
+    </group>
+</menu>
