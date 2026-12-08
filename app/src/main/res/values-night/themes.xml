@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyOfficeApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_light</color>
+        <item name="colorPrimaryDark">@color/primary</color>
+        <item name="colorSecondary">@color/secondary</color>
+        <item name="colorSurface">@color/dark_surface</color>
+        <item name="colorBackground">@color/dark_background</color>
+        <item name="colorError">@color/error</color>
+        <item name="android:textColorPrimary">@color/dark_text_primary</color>
+        <item name="android:textColorSecondary">@color/dark_text_secondary</color>
+        <item name="android:windowBackground">@color/dark_background</color>
+        <item name="materialDialogStyle">@style/Widget.MyOfficeApp.Dialog</item>
+    </style>
+</resources>
