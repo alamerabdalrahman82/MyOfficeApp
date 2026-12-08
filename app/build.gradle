@@ -1,0 +1,73 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.myapp.officesuite"
+        minSdk 21
+        targetSdk 36
+        versionCode 1
+        versionName "1.0.0"
+        multiDexEnabled true
+        ndk {
+            abiFilters "arm64-v8a", "armeabi-v7a", "x86", "x86_64"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            debuggable true
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    packagingOptions {
+        pickFirst 'META-INF/*.pro'
+        pickFirst 'META-INF/versions/*/module-info.class'
+    }
+}
+
+dependencies {
+    // AndroidX Core
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // ML Kit (Offline)
+    implementation 'com.google.mlkit:text-recognition:16.0.0'
+    implementation 'com.google.mlkit:text-recognition-arabic:16.0.0'
+    implementation 'com.google.mlkit:object-detection:17.0.0'
+
+    // ExoPlayer / Media3
+    implementation 'androidx.media3:media3-exoplayer:1.3.1'
+    implementation 'androidx.media3:media3-ui:1.3.1'
+
+    // PDF
+    implementation 'com.tom-roush:pdfbox-android:2.0.27.0'
+
+    // Document editing
+    implementation 'org.apache.poi:poi-ooxml:5.2.3'
+
+    // Image processing
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+
+    // Encryption
+    implementation 'androidx.security:security-crypto:1.1.0-alpha06'
+
+    // MultiDex
+    implementation 'androidx.multidex:multidex:2.0.1'
+
+    // Legacy storage APIs for API 21 compatibility
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+}
