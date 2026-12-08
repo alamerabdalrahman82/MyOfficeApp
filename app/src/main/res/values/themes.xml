@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyOfficeApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</color>
+        <item name="colorPrimaryDark">@color/primary_dark</color>
+        <item name="colorSecondary">@color/secondary</color>
+        <item name="colorSurface">@color/surface</color>
+        <item name="colorBackground">@color/background</color>
+        <item name="colorError">@color/error</color>
+        <item name="android:textColorPrimary">@color/text_primary</color>
+        <item name="android:textColorSecondary">@color/text_secondary</color>
+        <item name="android:windowBackground">@color/background</color>
+        <item name="materialDialogStyle">@style/Widget.MyOfficeApp.Dialog</item>
+    </style>
+
+    <style name="Theme.MyOfficeApp.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Widget.MyOfficeApp.Dialog" parent="Widget.Material3.Dialog">
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.MyOfficeApp.Button.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.MyOfficeApp.Button.Negative</item>
+    </style>
+
+    <style name="Widget.MyOfficeApp.Button.Positive" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/primary</color>
+    </style>
+
+    <style name="Widget.MyOfficeApp.Button.Negative" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/text_secondary</color>
+    </style>
+</resources>
